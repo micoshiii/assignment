@@ -1,0 +1,55 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image : url("pinkbg-image.avif") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.counter-box{
+    background-color: rgb(249, 133, 234);
+    padding: 30px 40px;
+    border-radius: 15px;
+    border: 300px solid black; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    color: rgb(11, 11, 11)
+}
+
+#countLabel{
+    display:block;
+    text-align : center;
+    font-size: 10em;
+    font-family : Helvetica;
+}
+
+#btnContainer{
+    text-align : center;
+}
+
+.buttons{
+    padding: 10px 20px;
+    text-size : 10em;
+    color: white;
+    background-color:rgb(246, 135, 194);
+    border-radius: 5px;
+    cursor: pointer;
+    transition : background-color 0.25s;
+
+}
+.buttons:hover{
+        background-color:rgb(241, 38, 146);
+}
+
+.counter-box{
+    width: 350px;
+    padding: 30px;
+    margin: 100px auto;
+
+    background-color:pink;   /* visible background */
+    border: 3px solid black;     /* 👈 THI
+}
